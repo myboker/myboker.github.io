@@ -86,13 +86,14 @@ p { margin: 0; }
 .authors { font-size: .94rem; margin-top: .45rem; }
 .authors strong { color: var(--red); }
 .authors .credit { white-space: nowrap; }
-.resources { display: flex; flex-wrap: wrap; gap: 2px 11px; margin-top: 5px; }
+.resources { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px 11px; margin-top: 5px; }
 .resources a { font-size: .94rem; color: var(--red); text-decoration: none; }
 .resources a::before { content: "["; }
 .resources a::after { content: "]"; }
 .resources a:hover { text-decoration: underline; }
 .projects article { padding-block: 10px; }
-.projects p { margin-top: .25rem; }
+.projects p { margin-top: .3rem; }
+.projects .authors { margin-top: .3rem; }
 .projects small { color: var(--muted); font: 400 .9rem/1.4 var(--body-font); margin-left: .35rem; letter-spacing: normal; }
 .blog-list { list-style: none; margin: 0; padding: 0; }
 .blog-list li { padding-block: 10px; }
