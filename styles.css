@@ -77,12 +77,12 @@ p { margin: 0; }
 .competition-awards img { width: 100%; height: 42px; object-fit: contain; }
 .competition-awards .medal { width: 26px; height: auto; justify-self: end; }
 .honors time, .date { color: var(--muted); font-variant-numeric: tabular-nums; text-align: end; }
-.paper, .project { display: grid; grid-template-columns: minmax(180px, 27%) minmax(0, 1fr); align-items: center; gap: 24px; padding-block: 16px; }
+.paper, .project { display: grid; grid-template-columns: minmax(180px, 27%) minmax(0, 1fr); align-items: start; gap: 24px; padding-block: 16px; }
 .paper + .paper, .projects article + article { border-top: 1px solid var(--rule); }
 .icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .figure {
   display: flex; align-items: center; justify-content: center;
-  width: 100%; aspect-ratio: 2 / 1; padding: 6px;
+  width: 100%; aspect-ratio: 2 / 1; padding: 6px; margin-top: 3px;
   background: #fff; border: 1px solid var(--rule); border-radius: 4px;
   overflow: hidden; transition: border-color .15s ease;
 }
@@ -138,6 +138,6 @@ p { margin: 0; }
   .competition-awards time { grid-column: 2; }
   .competition-awards .medal { grid-column: 3; }
   .paper, .project { grid-template-columns: 1fr; gap: 12px; }
-  .figure { max-width: 320px; }
+  .figure { max-width: 320px; margin-top: 0; }
   .entries li { gap: 12px; }
 }
